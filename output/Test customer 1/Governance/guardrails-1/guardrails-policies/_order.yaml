@@ -1,0 +1,10 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/governance
+---
+
+- permissions-for-gcp-policies
+- policy-changes-as-per-release
+- policy-exclusions
+- webhook-integration-for-policy-schedules

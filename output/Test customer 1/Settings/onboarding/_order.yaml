@@ -1,0 +1,12 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- aws-onboarding
+- azure-onboarding
+- gcp-onboarding
+- oci-onboarding
+- kubernetes-k8s-cluster-onboarding-ingestion-storage-agent-based
+- saas-onboarding

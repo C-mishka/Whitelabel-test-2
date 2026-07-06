@@ -1,0 +1,16 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/cloudops
+---
+
+- cloudops-overview
+- operations-posture
+- templates
+- blueprints
+- aws-ssm-documents
+- scripts
+- activity-notifications
+- monitoring-and-alerts
+- cloud-inventory
+- setup-and-manage-workloads

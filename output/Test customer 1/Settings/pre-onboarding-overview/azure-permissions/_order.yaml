@@ -1,0 +1,8 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- onboarding-permissions-for-azure-read-only
+- onboarding-permissions-for-azure-read-write

@@ -1,0 +1,8 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- onboarding-permissions-for-oci-read-only
+- onboarding-permissions-for-oci-read-write

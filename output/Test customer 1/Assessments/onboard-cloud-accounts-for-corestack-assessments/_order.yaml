@@ -1,0 +1,12 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/assessments
+---
+
+- aws-prerequisites-for-corestack-assessments
+- azure-prerequisites-for-corestack-assessments
+- gcp-prerequisites-for-corestack-assessments
+- aws-onboarding-for-corestack-assessments
+- azure-onboarding-for-corestack-assessments
+- gcp-onboarding-for-corestack-assessments
