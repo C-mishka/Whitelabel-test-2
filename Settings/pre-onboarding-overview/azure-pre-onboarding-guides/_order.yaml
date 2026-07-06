@@ -1,0 +1,11 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- pre-onboarding-for-azure-subscriptions
+- pre-onboarding-for-azure-enterprise-agreements-ea
+- pre-onboarding-for-azure-csp-direct-accounts
+- pre-onboarding-for-azure-enterprise-agreements-ea-copy
+- pre-onboarding-for-azure-microsoft-customer-agreement-mca

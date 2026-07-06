@@ -1,0 +1,10 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- jira-service-management-configure-tenant-level-settings
+- jira-sm-change-management-configuration
+- jira-service-management-tool-account-validate-details-and-configure-projects
+- jira-service-management-tool-account-onboarding

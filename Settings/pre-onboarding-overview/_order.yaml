@@ -1,0 +1,14 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- aws-permissions
+- aws-pre-onboarding-guides
+- azure-permissions
+- azure-pre-onboarding-guides
+- gcp-permissions
+- gcp-pre-onboarding-guides
+- oci-permissions
+- oci-pre-onboarding-guides

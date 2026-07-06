@@ -1,0 +1,15 @@
+---
+title: " Order"
+category:
+  uri: /branches/stable/categories/settings
+---
+
+- onboarding-permissions-for-gcp-read-only
+- onboarding-permissions-for-gcp-read-only-copy
+- onboarding-permissions-for-gcp-read-write
+- onboarding-permissions-for-gcp-read-write-copy
+- onboard-gcp-billing-account-manual-copy2
+- onboarding-of-billing-accounts-manual-approach
+- onboarding-of-billing-account-manual-approach-copy
+- onboard-a-gcp-linked-project-manual
+- onboard-gcp-linked-projects-organization-folder-scope-manual
